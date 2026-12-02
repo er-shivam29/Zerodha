@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Mac files
+.DS_Store
+
+# Archives
+frontend/public/fontawesome-free-7.3.1-web.zip
